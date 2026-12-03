@@ -16,4 +16,4 @@ The suite covers markets, tickers, order-book depth and recent trades, including
 
 ## GitHub Actions
 
-Tests run on pushes and pull requests to `main`. To start a run manually, go to **Actions → WhiteBIT API tests → Run workflow**.
+Tests run on pushes and pull requests to `main`. To start a run manually, go to **Actions > WhiteBIT API tests > Run workflow**.
